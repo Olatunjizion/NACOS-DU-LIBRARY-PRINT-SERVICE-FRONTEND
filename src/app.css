@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+
+:root {
+    --sans: 'Bricolage Grotesque Variable', sans-serif;
+
+    --primary: #4F46E5;
+    --primary-light: #3E70EC;
+    --primary-foreground: #ffffff;
+
+    --background: #FFFFFF;
+    --foreground: #000000;
+
+    --muted: #00000066;
+}
+
+@theme inline {
+    --color-primary: var(--primary);
+    --color-primary-light: var(--primary-light);
+    --color-primary-foreground: var(--primary-foreground);
+
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+
+    --color-muted: var(--muted);
+
+    --font-sans: var(--sans);
+}
+
+@layer base {
+    body {
+        background-color: var(--color-background);
+        color: var(--color-foreground);
+        font-family: var(--font-sans);
+    }
+
+    body,
+    html,
+    #app {
+        @apply h-svh w-full
+    }
+
+    h1 {
+        @apply text-5xl md:text-7xl font-bold
+    }
+
+    h2 {
+        @apply text-4xl md:text-6xl font-semibold
+    }
+
+    h3 {
+        @apply text-3xl md:text-5xl font-semibold
+    }
+
+    h4 {
+        @apply text-2xl md:text-4xl font-semibold
+    }
+
+    p {
+        @apply text-base
+    }
+
+    small {
+        @apply text-sm
+    }
+
+    button {
+        @apply cursor-pointer
+    }
+
+    input , input:focus, textarea, textarea:focus {
+        @apply outline-none
+    }
+}
+
+@layer components {
+    .gradient-bg {
+        @apply bg-linear-to-r from-primary to-primary-light text-white overflow-hidden
+    }
+
+    .inp {
+        @apply bg-background text-foreground px-4 py-2 rounded border border-muted focus:border-primary focus:ring-1 focus:ring-primary
+    }
+
+    .btn {
+        @apply bg-background text-foreground px-4 py-2 rounded hover:opacity-80 disabled:opacity-30 disabled:cursor-not-allowed flex items-center justify-center gap-2
+    }
+
+    .btn-primary {
+        @apply bg-primary text-primary-foreground
+    }
+
+    .btn-secondary {
+        @apply bg-primary/10 text-primary
+    }
+    
+    .btn-destructive {
+        @apply bg-red-500 text-white
+    }
+}
