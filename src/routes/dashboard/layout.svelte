@@ -49,7 +49,7 @@
                         >Staff Dashboard</a
                     >
                 {/if}
-                {#if $currentUser}
+                {#if $currentUser && !$currentUser.telegramId}
                     <a
                         target="_blank"
                         class="btn btn-secondary"
