@@ -4,7 +4,7 @@ import { QueryClient } from '@tanstack/svelte-query'
 
 const IS_DEV = false
 
-export const client = treaty<App>(IS_DEV ? 'localhost:3000' : 'lps-backend.nacosdominionuniversity.site')
+export const client = treaty<App>(IS_DEV ? 'localhost:3000' : 'lpsbackend.nacosdominionuniversity.site')
 
 
 export const queryClient = new QueryClient()
