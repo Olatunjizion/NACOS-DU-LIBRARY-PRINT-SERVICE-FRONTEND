@@ -53,7 +53,7 @@
                     <a
                         target="_blank"
                         class="btn btn-secondary"
-                        href={`https://t.me/nacos_du_lps_bot?start=authenticate_${encodeEmail($currentUser.email)}`}
+                        href={`https://t.me/nacos_du_print_bot?start=authenticate_${encodeEmail($currentUser.email)}`}
                     >
                         CONNECT TO TELEGRAM
                     </a>
